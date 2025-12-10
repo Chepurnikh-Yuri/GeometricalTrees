@@ -14,13 +14,12 @@ add_subdirectory(third_party/googletest)
 # test
 enable_testing()
 
-add_executable(geometrical_trees_test test/test.cpp)
+add_executable(geometrical_trees_test test/rtree.cpp)
 
 target_link_libraries(
     geometrical_trees_test
     PRIVATE
     geometrical_trees
-    gtest
     gtest_main
 )
 
